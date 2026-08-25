@@ -1,0 +1,25 @@
+{
+  "name": "chrome-agent-bridge",
+  "version": "0.1.0",
+  "description": "Universal Chrome control for AI coding agents — OpenCode, Codex, Claude Code, or anything with a shell. CDP-native, zero extensions, verb-shaped CLI.",
+  "type": "module",
+  "bin": { "cab": "./dist/cli.js" },
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "test": "node --test dist/*.test.js"
+  },
+  "keywords": ["chrome", "cdp", "devtools-protocol", "ai-agents", "opencode", "codex", "claude", "browser-automation", "cli"],
+  "license": "MIT",
+  "engines": { "node": ">=18" },
+  "dependencies": {
+    "ws": "^8.18.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "@types/ws": "^8.5.13",
+    "typescript": "^5.7.0"
+  }
+}

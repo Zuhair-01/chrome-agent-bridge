@@ -1,0 +1,35 @@
+<svg width="1200" height="300" viewBox="0 0 1200 300" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1200" y2="300" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#05070F"/><stop offset="1" stop-color="#0A0E1C"/>
+    </linearGradient>
+    <linearGradient id="word" x1="330" y1="130" x2="1130" y2="190" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#6D8BFF"/><stop offset=".55" stop-color="#9B6DFF"/><stop offset="1" stop-color="#FFC861"/>
+    </linearGradient>
+    <radialGradient id="glow1" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(240 90) scale(340)">
+      <stop stop-color="#3D5BFF" stop-opacity=".5"/><stop offset="1" stop-color="#3D5BFF" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glow2" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(1020 230) scale(320)">
+      <stop stop-color="#8B3DFF" stop-opacity=".45"/><stop offset="1" stop-color="#8B3DFF" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1200" height="300" fill="url(#bg)"/>
+  <rect width="1200" height="300" fill="url(#glow1)"/>
+  <rect width="1200" height="300" fill="url(#glow2)"/>
+  <g opacity=".16" stroke="#1C2440">
+    <path d="M0 60H1200M0 120H1200M0 180H1200M0 240H1200"/>
+    <path d="M100 0V300M200 0V300M300 0V300M400 0V300M500 0V300M600 0V300M700 0V300M800 0V300M900 0V300M1000 0V300M1100 0V300"/>
+  </g>
+  <g>
+    <rect x="64" y="86" width="128" height="128" rx="30" fill="#0D1224" stroke="#2A3560" stroke-width="2"/>
+    <text x="128" y="168" font-family="JetBrains Mono, monospace" font-size="46" font-weight="700" fill="#E8ECF8" text-anchor="middle">&gt;_</text>
+    <circle cx="176" cy="102" r="7" fill="#3DDC97"/>
+  </g>
+  <text x="236" y="152" font-family="Inter, Segoe UI, sans-serif" font-size="58" font-weight="800" fill="#E8ECF8" letter-spacing="-2">chrome-agent-bridge</text>
+  <text x="240" y="204" font-family="Inter, Segoe UI, sans-serif" font-size="24" font-weight="600" fill="url(#word)">any AI agent. any shell. a real browser.</text>
+  <g font-family="JetBrains Mono, monospace" font-size="15">
+    <rect x="240" y="232" width="118" height="34" rx="17" fill="#0D1224" stroke="#2A3560"/><text x="299" y="254" fill="#8B94AD" text-anchor="middle">$ cab tree</text>
+    <rect x="370" y="232" width="126" height="34" rx="17" fill="#0D1224" stroke="#2A3560"/><text x="433" y="254" fill="#8B94AD" text-anchor="middle">$ cab click</text>
+    <rect x="508" y="232" width="112" height="34" rx="17" fill="#0D1224" stroke="#2A3560"/><text x="564" y="254" fill="#8B94AD" text-anchor="middle">$ cab see</text>
+  </g>
+</svg>
